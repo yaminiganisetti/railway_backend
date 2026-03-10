@@ -1,0 +1,7 @@
+module.exports = {
+  NOTIFICATIONS_LIST: 60 * 10,
+  NOTIFICATION_ITEM: 60 * 10,
+  QUESTIONS_LIST: 60 * 15,
+  OTP: 60 * 5,
+  SESSION: 60 * 30,
+};
